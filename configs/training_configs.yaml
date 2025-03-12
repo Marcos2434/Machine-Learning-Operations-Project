@@ -1,0 +1,9 @@
+hyperparameters:
+  batch_size: 70
+  epochs: 6
+
+optimizer:
+  name: AdamW
+  lr: 2e-2
+
+criterion: CrossEntropyLoss
